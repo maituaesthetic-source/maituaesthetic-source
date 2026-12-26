@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋, I'm Maitrik Patel</h1>
+<!-- <h1 align="center">Hey 👋, I'm Maitrik Patel</h1>
 <h3 align="center">🚀 📊 Data Science & ML learner</h3>
 
 <p align="center">
@@ -89,4 +89,126 @@ EDA, visualization & insights using real datasets
 
 ---
 
-<h3 align="center">⭐ If you like my work, star my repositories ⭐</h3>
+<h3 align="center">⭐ If you like my work, star my repositories ⭐</h3> -->
+# Hey, I'm Maitrik Patel 👋
+
+### Aspiring Data Scientist | Machine Learning & AI Enthusiast | Developer
+
+I’m a Computer Engineering student passionate about turning data into insights and ideas into intelligent software.
+
+I enjoy exploring how technology works behind the scenes — from building machine learning models and recommendation systems to developing full-stack applications and AI-powered solutions.
+
+My focus is not just learning technologies, but understanding them, experimenting with them, and using them to solve real-world problems.
+
+---
+
+## 🧠 About Me
+
+- 🎓 Computer Engineering Student
+- 📊 Interested in Data Science, Machine Learning, and Artificial Intelligence.
+- 🤖 Exploring AI Automation, Recommendation Systems, and Intelligent Applications.
+- 💻 Building projects with Python and modern web technologies.
+- 🔍 Interested in understanding algorithms, model architectures, and system design.
+- 🚀 Long-term vision: Build impactful AI-powered products and technology solutions.
+
+**My philosophy:** Learn the fundamentals, build real projects, experiment with ideas, and keep improving.
+
+---
+
+## ⚡ What I'm Working On
+
+- Developing practical Machine Learning and Data Science projects.
+- Exploring recommendation algorithms and predictive modeling.
+- Learning how to integrate AI models into real-world applications.
+- Building full-stack applications with backend and database integration.
+- Exploring AI automation and intelligent workflows.
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages**
+
+\
+
+
+**Data Science & Machine Learning**
+
+
+
+\
+
+
+**Frontend Development**
+
+
+
+\
+
+
+**Backend & Database**
+
+
+
+\
+
+
+**Tools & Platforms**
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Machine Learning & AI
+
+Building intelligent systems using machine learning, deep learning, and pretrained models.
+
+### 📊 Data Science & Analytics
+
+Exploring datasets, performing exploratory data analysis, discovering patterns, and extracting meaningful insights.
+
+### 🧠 Recommendation Systems
+
+Experimenting with collaborative filtering, content-based filtering, graph-based recommendations, and similarity algorithms.
+
+### 🌐 Full-Stack Applications
+
+Developing applications that combine frontend interfaces, backend services, databases, and AI integration.
+
+*Explore my repositories to see what I'm building.*
+
+---
+
+## 📈 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=officialmaitrik0809-creator&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=officialmaitrik0809-creator\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=officialmaitrik0809-creator&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=officialmaitrik0809-creator\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=officialmaitrik0809-creator&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=officialmaitrik0809-creator\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/maitrik-patel-84467b422/](https://linkedin.com/in/maitrik-patel-84467b422/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/officialmaitrik0809-creator](https://github.com/officialmaitrik0809-creator)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building today, learning every day, and creating solutions for tomorrow."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+\</p>
